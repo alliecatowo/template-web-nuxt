@@ -1,5 +1,8 @@
 # template-web-nuxt
 
+[![CI](https://github.com/alliecatowo/template-web-nuxt/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/template-web-nuxt/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Nuxt app template with CI, Firebase and docs.
 
 ## Install
