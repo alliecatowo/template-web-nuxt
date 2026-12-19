@@ -12,3 +12,14 @@ minimumReleaseAgeExclude:
   - '@vue/language-core@3.3.12'
   - eslint@10.12.0
   - vue-tsc@3.3.12
+
+# Force patched transitive versions (Dependabot alerts). Drop each entry once
+# the parent package depends on a patched release itself.
+overrides:
+  'cross-spawn@>=7.0.0 <7.1.1': ^7.1.1
+  'node-forge@>=1.0.0 <1.4.1': ^1.4.1
+  'tar@>=7.0.0 <7.5.24': ^7.5.24
+  'ws@>=8.0.0 <8.23.0': ^8.23.0
+  '@modelcontextprotocol/server@>=2.0.0 <2.3.0': ^2.3.0
+  '@modelcontextprotocol/client@>=2.0.0 <2.3.0': ^2.3.0
+  '@modelcontextprotocol/core@>=2.0.0 <2.3.0': ^2.3.0
