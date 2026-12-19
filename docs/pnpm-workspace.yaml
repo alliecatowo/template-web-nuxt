@@ -2,3 +2,7 @@
 packages: []
 allowBuilds:
   esbuild: true
+
+# Force patched transitive versions (Dependabot alerts).
+overrides:
+  'vite@<6.4.6': ^6.4.6
