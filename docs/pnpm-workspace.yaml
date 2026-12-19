@@ -3,6 +3,7 @@ packages: []
 allowBuilds:
   esbuild: true
 
-# Force patched transitive versions (Dependabot alerts).
+# Force patched transitive versions (Dependabot alerts). Drop each entry once
+# the parent package depends on a patched release itself.
 overrides:
   'vite@<6.4.6': ^6.4.6
