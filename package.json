@@ -23,7 +23,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@nuxt/ui": "4.13.2",
+    "@nuxt/ui": "4.13.3",
     "nuxt": "4.7.1",
     "tailwindcss": "4.3.5",
     "vue": "3.5.47"
